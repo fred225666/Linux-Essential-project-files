@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Thu May 14 12:46:03 2026 as: /usr/lib/nmap/nmap --privileged -sT -p 3306 -oG mySQLscan 192.168.23.128/24
+Host: 192.168.23.1 ()	Status: Up
+Host: 192.168.23.1 ()	Ports: 3306/filtered/tcp//mysql///
+Host: 192.168.23.2 ()	Status: Up
+Host: 192.168.23.2 ()	Ports: 3306/closed/tcp//mysql///
+Host: 192.168.23.254 ()	Status: Up
+Host: 192.168.23.254 ()	Ports: 3306/filtered/tcp//mysql///
+Host: 192.168.23.128 ()	Status: Up
+Host: 192.168.23.128 ()	Ports: 3306/closed/tcp//mysql///
+# Nmap done at Thu May 14 12:46:08 2026 -- 256 IP addresses (4 hosts up) scanned in 4.21 seconds

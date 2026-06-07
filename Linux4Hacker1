@@ -1,0 +1,7 @@
+#! /bin/bash
+echo "Good morning!"
+echo -n "How are you today?"
+read respond
+
+echo "you said $response"
+echo "Thank you"

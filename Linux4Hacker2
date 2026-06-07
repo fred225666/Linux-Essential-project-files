@@ -1,0 +1,7 @@
+#! /bin/bash
+
+echo "what time is it"
+read time_input
+
+echo "you entered: $time_input"
+echo "Thank you"
